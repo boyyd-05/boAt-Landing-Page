@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background-color: #1e252b; /* Hadak el-gris/bleu l'foncé li f'Figma */
+    color: white;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ff0000; /* Harf A b'el-ahmar */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+nav ul li a.active {
+    color: #ff0000;
+    opacity: 1;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.icon {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8%;
+    min-height: 80vh;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 85px; /* Kbir kima f'el-photo */
+    font-weight: 700;
+    color: #f1ede1; /* White/Cream color */
+}
+
+.hero-text h3 {
+    font-size: 20px;
+    color: #ffffff;
+    opacity: 0.8;
+    margin: 10px 0;
+    letter-spacing: 1px;
+}
+
+.price {
+    font-size: 40px;
+    color: #ff0000;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-red {
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 1px solid #ffffff;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 550px; /* Rigelha 3la hsab l'image */
+}
